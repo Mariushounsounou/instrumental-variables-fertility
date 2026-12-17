@@ -1,0 +1,5 @@
+"instrument","covariates","q","F_robust","df2","p"
+"samesex","age, agefstm, educ, black, hispan",5,0.873484190742407,31851,0.497828335500834
+"multi2nd","age, agefstm, educ, black, hispan, boy1st, boy2nd",7,2.10972043255938,31849,0.0391217610867232
+"samesex","age, agefstm, black, hispan",4,1.08628900766821,31852,0.361324533795661
+"multi2nd","age, agefstm, black, hispan, boy1st",5,2.83558799353753,31851,0.0145325001622945

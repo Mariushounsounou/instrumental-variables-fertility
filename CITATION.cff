@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Instrumental Variables and the Effect of Fertility on Maternal Employment"
+authors:
+  - family-names: "Hounsounou"
+    given-names: "Marius"
+license: MIT

@@ -1,0 +1,8 @@
+"check","observed","expected","passed"
+"number of rows",31857,31857,TRUE
+"missing values",0,0,TRUE
+"twins at second birth (multi2nd = 1)",276,276,TRUE
+"agesq equals age^2",1,1,TRUE
+"weeks = 0 exactly when worked = 0",1,1,TRUE
+"hours = 0 exactly when worked = 0",1,1,TRUE
+"binary variables take values in {0, 1}",1,1,TRUE

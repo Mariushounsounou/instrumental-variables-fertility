@@ -1,0 +1,15 @@
+Package: instrumentalvariablesfertility
+Title: Instrumental Variables Analysis of Fertility and Maternal Labor Supply
+Version: 0.1.0
+Authors@R: person("Marius", "Hounsounou", role = c("aut", "cre"))
+Description: Replication-style analysis of the effect of having more than two
+    children on maternal labor supply using two instruments (same-sex first two
+    children, twin second birth), with joint 2SLS and two-step GMM estimation,
+    overidentification and instrument-equality tests, and a Monte Carlo study of
+    the estimators and tests. The repository is a set of R scripts, not an
+    installable package; this file records the software requirements.
+License: MIT
+Depends: R (>= 4.3)
+Imports: parallel
+Suggests: ggplot2, wooldridge
+Encoding: UTF-8
